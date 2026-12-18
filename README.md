@@ -5,6 +5,6 @@
 1. Unzip the whole folder.
 2. Open Steam.
 3. Run `BananaBank.exe`. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**.
-4. **Play with friends**, then **Join** next to your friend's name. (To host: **Host a game**, then **Invite**.)
+4. Click **Friends**, then **Join** next to your friend's name. (To host: **Play**, then **Invite friends**, then **Start**.)
 
 Steam will say you're playing Spacewar. That's normal for now.
